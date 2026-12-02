@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/mugo_varnish",
     "description": "Mugo Varnish for Exponential: purges the Varnish cache of the pages a publish affects, gives administrators a page to purge by condition, and can vary the cache of signed-in users by a role hash.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [
         "exponential",
         "exponential-legacy",
@@ -39,9 +39,10 @@
     "require": {
         "php": ">=8.0",
         "ext-curl": "*",
-        "se7enxweb/exponential-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential-extension-name": "mugo_varnish",
         "ezpublish-legacy-extension-name": "mugo_varnish",
         "installer-name": "mugo_varnish"
     }
