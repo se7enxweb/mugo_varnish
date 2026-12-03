@@ -378,3 +378,5 @@ this fork for Exponential.
 
 - Copyright (C) 2012 - 2018 Mugo Web
 - Copyright (C) 1998 - 2026 7x
+
+**Official status:** Officially Approved for Exponential 6.
